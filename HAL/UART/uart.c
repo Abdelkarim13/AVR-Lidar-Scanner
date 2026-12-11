@@ -13,7 +13,7 @@ void UART_Init(void)
     UBRR0L = (uint8_t)(UBRR_VALUE);
 
     // Enable transmitter 
-    //UCSR0B = (1 << TXEN0);
+    UCSR0B = (1 << TXEN0);
 
     // 8-bit data, 1 stop bit, no parity 
     UCSR0C = (1 << UCSZ01) | (1 << UCSZ00);
